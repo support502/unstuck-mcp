@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.unstuckapi/unstuck",
+  "title": "Unstuck",
+  "description": "Lead finding for agents — tech leads, email find/verify, Maps, SEC, web. Pay-per-call, free sample.",
+  "websiteUrl": "https://unstuckapi.com",
+  "repository": {
+    "url": "https://github.com/support502/unstuck-mcp",
+    "source": "github"
+  },
+  "version": "1.0.2",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://unstuckapi.com/mcp",
+      "headers": [
+        {
+          "description": "Bearer <your Unstuck API key>. Optional to connect, list tools, and use the free lead sample; paid calls need it. Buy credits at https://unstuckapi.com/top-up (failed calls are free).",
+          "isSecret": true,
+          "name": "Authorization"
+        }
+      ]
+    }
+  ]
+}
